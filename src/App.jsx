@@ -27,7 +27,7 @@ const App = () => {
     dispatch(deleteTodo({id}))
     
   }
-  const editTodoFromRedux = (oldTitle , id,newid)=>{
+  const editTodoFromRedux = (oldTitle , id)=>{
     console.log(id);
     const title = prompt("enter updated value" , oldTitle)
     dispatch(editTodo({
